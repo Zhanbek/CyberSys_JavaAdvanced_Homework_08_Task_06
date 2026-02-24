@@ -9,7 +9,7 @@ public class Main {
 
         Thread t1 = new Thread(() -> firstResource.work(secondResource), "T1");
         Thread t2 = new Thread(() -> firstResource.work(secondResource), "T2");
-        
+
         t1.start();
         t2.start();
     }
